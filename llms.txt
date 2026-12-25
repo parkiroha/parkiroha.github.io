@@ -7,10 +7,10 @@
 - 특징: 말 틀 19가지를 "왜 이렇게 말하는지"부터 푸는 패턴 해부와 본문 문장 사이의 교차 참조, 챕터당 새 패턴 1~2개, 학습자 대사는 배운 패턴만 사용, 점원 말은 실제 표현 그대로 '알아듣기만' 표시, 로마자 없음.
 
 ## 페이지
-- [4주로 완성하는 생존 일본어 — 히라가나부터 하루 한 챕터](https://russell0908.github.io/)
-- [일본 편의점에서 점원이 하는 말과 내가 할 말 — 대답은 두 마디면 충분합니다](https://russell0908.github.io/konbini.html)
-- [일본 식당에서 주문하고 계산하기 — 입장부터 계산까지 점원의 말과 내 대답](https://russell0908.github.io/restaurant.html)
-- [한 달 뒤 일본 여행, 히라가나부터 4주 계획 — DAY 1~28 학습표](https://russell0908.github.io/4week-plan.html)
+- [4주로 완성하는 생존 일본어 — 히라가나부터 하루 한 챕터](https://parkiroha.github.io/)
+- [일본 편의점에서 점원이 하는 말과 내가 할 말 — 대답은 두 마디면 충분합니다](https://parkiroha.github.io/konbini.html)
+- [일본 식당에서 주문하고 계산하기 — 입장부터 계산까지 점원의 말과 내 대답](https://parkiroha.github.io/restaurant.html)
+- [한 달 뒤 일본 여행, 히라가나부터 4주 계획 — DAY 1~28 학습표](https://parkiroha.github.io/4week-plan.html)
 
 ## 구매
 - [유페이퍼](https://1472man.upaper.kr/content/1236516) (교보문고·알라딘·예스24·북큐브·메가스터디 미북·스콘 등록 진행 중)
